@@ -303,10 +303,11 @@
                         <img src="img/sierra_negra/letrero_telecopio.jpg"
                             alt="Letrero del Gran Telescopio Milimétrico Alfonso Serrano"
                             class="section-section__image mb-3" loading="lazy">
-                        <iframe
-                            src="https://www.google.com/maps?q=Volc%C3%A1n+Sierra+Negra%2C+Puebla%2C+M%C3%A9xico&amp;output=embed"
-                            class="section-section__map" title="Mapa del volcán Sierra Negra" loading="lazy"
-                            referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                        <!-- embed.js (al final de la página) convierte este div en la tarjeta de Strava -->
+                        <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="21416186593"
+                            data-style="standard" data-from-embed="false"
+                            data-token="204GPP5sDsKDZQ0qBnxrdIycDe4pNJ-FepVAwWpC7Yk"></div>
+                        <script src="https://strava-embeds.com/embed.js"></script>
                     </div>
                 </div>
             </div>
@@ -338,10 +339,10 @@
                         <img src="img/cofre_perote/letrero_cofre.jpg"
                             alt="El equipo Gaia Hybrid Athletes durante una aventura de montaña"
                             class="section-section__image mb-3" loading="lazy">
-                        <iframe
-                            src="https://www.google.com/maps?q=Cofre+de+Perote%2C+Veracruz%2C+M%C3%A9xico&amp;output=embed"
-                            class="section-section__map" title="Mapa del Cofre de Perote" loading="lazy"
-                            referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                        <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="21004570977"
+                            data-style="standard" data-from-embed="false"
+                            data-token="O6GgKg3XqGsScunl-Ac6hlgsn4SgKBZnPsFm2nRgrl8"></div>
+                        <script src="https://strava-embeds.com/embed.js"></script>
                     </div>
 
                 </div>
@@ -442,7 +443,8 @@
                     </fieldset>
                     <fieldset class="questionnaire-question">
                         <legend id="respondentEventLabel">Montaña que subir&aacute;s </legend>
-                        <select id="respondentEvent" name="event" class="form-control" aria-labelledby="respondentEventLabel" required>
+                        <select id="respondentEvent" name="event" class="form-control"
+                            aria-labelledby="respondentEventLabel" required>
                             <option value="">Selecciona una montaña</option>
                             <option value="Cofre_de_perote">Cofre de perote</option>
                             <option value="Sierra_Negra">Sierra Negra</option>
@@ -610,5 +612,7 @@
         <!-- Template Javascript -->
         <script src="js/main.js"></script>
         <script src="js/form.js"></script>
-    </body>
+        <script src="https://strava-embeds.com/embed.js" async></script>
+</body>
+
 </html>
