@@ -26,16 +26,18 @@
 </head>
 
 <body>
+    <header class="site-header">
     <!-- Topbar Start -->
     <div class="container-fluid d-none d-lg-block">
         <div class="row align-items-center bg-white py-3 px-lg-5">
             <div class="col-lg-4">
-                <a href="index.html"
-                    class="navbar-brand p-0 d-none d-lg-flex align-items-center">
-                    <img src="img/logo.jpg" alt="Gaia Hybrid Athletes"
-                        width="70" height="70" class="mr-3"
+                <a href="index.html" class="navbar-brand p-0 d-none d-lg-flex align-items-center">
+                    <img src="img/logo.jpg" alt="Gaia Hybrid Athletes" width="70" height="70" class="mr-3"
                         style="object-fit: cover; border-radius: 50%;">
-                    <h1 class="m-0 h3 text-uppercase text-primary">Gaia Hybrid Athletes</h1>
+                    <span class="d-flex flex-column">
+                        <h1 class="m-0 h3 text-uppercase text-primary">Gaia Hybrid Athletes</h1>
+                        <small class="text-muted text-uppercase">Naturaleza, reto, comunidad</small>
+                    </span>
                 </a>
             </div>
         </div>
@@ -46,30 +48,38 @@
     <!-- Navbar Start -->
     <div class="container-fluid p-0">
         <nav class="navbar navbar-expand-lg bg-dark navbar-dark py-2 py-lg-0 px-lg-5">
-            <a href="index.html"
-                class="navbar-brand d-lg-none d-flex align-items-center py-0">
-                <img src="img/logo.jpg" alt="Gaia Hybrid Athletes"
-                    width="48" height="48" class="mr-2"
+            <a href="index.html" class="navbar-brand d-lg-none d-flex align-items-center py-0">
+                <img src="img/logo.jpg" alt="Gaia Hybrid Athletes" width="48" height="48" class="mr-2"
                     style="object-fit: cover; border-radius: 50%;">
-                <span class="h5 m-0 text-uppercase text-primary">Gaia Hybrid Athletes</span>
+                <span class="d-flex flex-column">
+                    <span class="h5 m-0 text-uppercase text-primary">Gaia Hybrid Athletes</span>
+                    <small class="text-white-50 text-uppercase">Naturaleza, reto, comunidad</small>
+                </span>
             </a>
-            <button type="button" class="navbar-toggler ml-auto"
-                data-toggle="collapse" data-target="#navbarCollapse">
+            <button type="button" class="navbar-toggler ml-auto" data-toggle="collapse" data-target="#navbarCollapse">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse justify-content-between px-0 px-lg-3" id="navbarCollapse">
                 <div class="navbar-nav mr-auto py-0">
-                    <a href="index.html" class="nav-item nav-link active">Inicio</a>
-                    <a href="primero.html" class="nav-item nav-link">2025</a>
-                    <a href="segundo.html" class="nav-item nav-link">2026</a>
+                    <a href="#inicio" class="nav-item nav-link active">Inicio</a>
+                    <details class="routes-menu">
+                        <summary class="nav-link routes-menu__summary">Rutas</summary>
+                        <div class="routes-menu__links">
+                            <a href="#sierra-negra" class="routes-menu__link">Sierra Negra</a>
+                            <a href="#cofre-perote" class="routes-menu__link">Cofre Perote</a>
+                        </div>
+                    </details>
+                    <a href="#redes-sociales" class="nav-item nav-link">Redes sociales</a>
                 </div>
+            </div>
         </nav>
     </div>
     <!-- Navbar End -->
+    </header>
 
 
     <!-- Main News Slider Start -->
-    <div class="container-fluid">
+    <div class="container-fluid" id="inicio">
         <div class="row">
             <div class="col-lg-7 px-0">
                 <div class="owl-carousel main-carousel position-relative">
@@ -82,7 +92,8 @@
                                     href="">Sierra Negra</a>
                                 <a class="text-white" href="">Ago, 2025</a>
                             </div>
-                            <a class="h2 m-0 text-white text-uppercase font-weight-bold" href="">El inicio de nuestra aventura.</a>
+                            <a class="h2 m-0 text-white text-uppercase font-weight-bold" href="">El inicio de nuestra
+                                aventura.</a>
                         </div>
                     </div>
                     <div class="position-relative overflow-hidden" style="height: 500px;">
@@ -93,7 +104,8 @@
                                     href="">Pico de orizaba</a>
                                 <a class="text-white" href="">Ago, 2026</a>
                             </div>
-                            <a class="h2 m-0 text-white text-uppercase font-weight-bold" href="">Amanecer que vale la pena.</a>
+                            <a class="h2 m-0 text-white text-uppercase font-weight-bold" href="">Amanecer que vale la
+                                pena.</a>
                         </div>
                     </div>
                     <div class="position-relative overflow-hidden" style="height: 500px;">
@@ -106,6 +118,18 @@
                                 <a class="text-white" href="">Nov, 2026</a>
                             </div>
                             <a class="h2 m-0 text-white text-uppercase font-weight-bold" href="">Hermosas vistas.</a>
+                        </div>
+                    </div>
+                    <div class="position-relative overflow-hidden" style="height: 500px;">
+                        <img class="img-fluid h-100" src="img/berro/foto_grupal.jpg" style="object-fit: cover;">
+                        <div class="overlay">
+                            <div class="mb-2">
+                                <a class="badge badge-primary text-uppercase font-weight-semi-bold p-2 mr-2" href="">El
+                                    Berro</a>
+                                <a class="text-white" href="">Ago, 2026</a>
+                            </div>
+                            <a class="h2 m-0 text-white text-uppercase font-weight-bold" href="">Amistad en la
+                                montaña.</a>
                         </div>
                     </div>
                 </div>
@@ -122,8 +146,7 @@
                                         href="">El Berro</a>
                                     <a class="text-white" href=""><small>Ago, 2026</small></a>
                                 </div>
-                                <a class="h6 m-0 text-white text-uppercase font-weight-semi-bold" href="">Carnita
-                                    asada.</a>
+                                <a class="h6 m-0 text-white text-uppercase font-weight-semi-bold" href="">Camping.</a>
                             </div>
                         </div>
                     </div>
@@ -207,7 +230,7 @@
     <div class="container-fluid pt-5 mb-3">
         <div class="container">
             <div class="section-title">
-                <h4 class="m-0 text-uppercase font-weight-bold">Resumen de nuestras aventuras.</h4>
+                <h4 class="m-0 text-uppercase font-weight-bold">Nuestras aventuras.</h4>
             </div>
             <div class="owl-carousel news-carousel carousel-item-4 position-relative">
                 <div class="position-relative overflow-hidden" style="height: 300px;">
@@ -225,20 +248,23 @@
                 <div class="position-relative overflow-hidden" style="height: 300px;">
                     <img class="img-fluid h-100" src="img/cerro_silla/coati.jpg" style="object-fit: cover;">
                     <div class="overlay">
-                        <a class="h6 m-0 text-white text-uppercase font-weight-semi-bold" href="">Un amigo en el camino.</a>
+                        <a class="h6 m-0 text-white text-uppercase font-weight-semi-bold" href="">Un amigo en el
+                            camino.</a>
                     </div>
                 </div>
                 <div class="position-relative overflow-hidden" style="height: 300px;">
                     <img class="img-fluid h-100" src="img/cofre_perote/espinazo.jpg" style="object-fit: cover;">
                     <div class="overlay">
-                        <a class="h6 m-0 text-white text-uppercase font-weight-semi-bold" href="">¿Te atrever&iacute;as a pasar por aqu&iacute;?</a>
+                        <a class="h6 m-0 text-white text-uppercase font-weight-semi-bold" href="">¿Te atrever&iacute;as
+                            a pasar por aqu&iacute;?</a>
                     </div>
                 </div>
                 <div class="position-relative overflow-hidden" style="height: 300px;">
                     <img class="img-fluid h-100" src="img/gentil/volvan_nubes.jpg" style="object-fit: cover;">
                     <div class="overlay">
                         <div class="mb-2">
-                            <a class="h6 m-0 text-white text-uppercase font-weight-semi-bold" href="">Un mar de nubes.</a>
+                            <a class="h6 m-0 text-white text-uppercase font-weight-semi-bold" href="">Un mar de
+                                nubes.</a>
                         </div>
                     </div>
                 </div>
@@ -246,6 +272,120 @@
         </div>
         <!-- Featured News Slider End -->
 
+        <!-- sierra negra Section Start -->
+        <section id="sierra-negra" class="container-fluid py-5 section-section">
+            <div class="container py-lg-4">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+                        <h2 class="section-section__title">Sierra Negra</h2>
+                        <p class="section-section__copy">
+                            Sierra Negra, también conocida como Tliltépetl, es un volcán de Puebla que alcanza
+                            aproximadamente 4,580 metros sobre el nivel del mar. Está muy cerca del Pico de Orizaba,
+                            y su entorno de alta montaña ofrece amplias vistas de la región en días despejados.
+                        </p>
+                        <p class="section-section__copy">
+                            En sus alturas se encuentra el Gran Telescopio Milimétrico Alfonso Serrano, un
+                            radiotelescopio
+                            de 50 metros de diámetro que estudia el universo en ondas milimétricas. Así, Sierra Negra
+                            reúne dos mundos en un mismo lugar: la aventura de montaña y la investigación astronómica.
+                        </p>
+                        <div class="d-flex align-items-center mt-4">
+                            <img src="img/logo.jpg" alt="" width="64" height="64" class="section-section__avatar mr-3">
+                            <div>
+                                <h3 class="section-section__author mb-1">Gaia Hybrid Athletes</h3>
+                                <span class="section-section__caption">Naturaleza, reto, comunidad</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <img src="img/sierra_negra/letrero_telecopio.jpg"
+                            alt="Letrero del Gran Telescopio Milimétrico Alfonso Serrano"
+                            class="section-section__image mb-3" loading="lazy">
+                        <iframe
+                            src="https://www.google.com/maps?q=Volc%C3%A1n+Sierra+Negra%2C+Puebla%2C+M%C3%A9xico&amp;output=embed"
+                            class="section-section__map" title="Mapa del volcán Sierra Negra" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- sierra negra Section End -->
+
+        <!-- cofre perote Section Start -->
+        <section id="cofre-perote" class="container-fluid py-5 section-section">
+            <div class="container py-lg-4">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+                        <h2 class="section-section__title">Cofre Perote</h2>
+                        <p class="section-section__copy">
+                            Esta es una sección de ejemplo para compartir una aventura, un recuerdo o una historia
+                            de Gaia Hybrid Athletes.
+                        </p>
+                        <p class="section-section__copy">
+                            Aquí puedes agregar más detalles sobre el recorrido y lo que vivieron en el camino.
+                        </p>
+                        <div class="d-flex align-items-center mt-4">
+                            <img src="img/logo.jpg" alt="" width="64" height="64" class="section-section__avatar mr-3">
+                            <div>
+                                <h3 class="section-section__author mb-1">Gaia Hybrid Athletes</h3>
+                                <span class="section-section__caption">Naturaleza, reto, comunidad</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <img src="img/cofre_perote/letrero_cofre.jpg"
+                            alt="El equipo Gaia Hybrid Athletes durante una aventura de montaña"
+                            class="section-section__image mb-3" loading="lazy">
+                        <iframe
+                            src="https://www.google.com/maps?q=Cofre+de+Perote%2C+Veracruz%2C+M%C3%A9xico&amp;output=embed"
+                            class="section-section__map" title="Mapa del Cofre de Perote" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- cofre perote Section End -->
+
+        <!-- Social networks Start -->
+        <section id="redes-sociales" class="container-fluid py-5 social-section">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <h2 class="social-section__title">Redes sociales</h2>
+                    <p class="social-section__intro mb-0">
+                        Sigue a Gaia Hybrid Athletes en nuestras redes sociales para estar al tanto de las últimas
+                        novedades y aventuras.
+                    </p>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-md-4 mb-3">
+                        <div class="social-card">
+                            <span class="social-card__icon" aria-hidden="true">
+                                <i class="fab fa-instagram"></i>
+                            </span>
+                            <div>
+                                <h3 class="social-card__name">Instagram</h3>
+                                <a href="https://www.instagram.com/gaia_hybrid_athletes?utm_source=ig_web_button_share_sheet&fqnt=ZDNlZDc0MzIxNw=="
+                                    target="_blank" class="btn btn-outline-primary">Visitar perfil</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="social-card">
+                            <span class="social-card__icon" aria-hidden="true">
+                                <i class="fab fa-strava"></i>
+                            </span>
+                            <div>
+                                <h3 class="social-card__name">Strava</h3>
+                                <a href="https://strava.app.link/ZziTeEGXYXb" target="_blank" rel="noopener noreferrer"
+                                    class="btn btn-outline-primary">Visitar perfil</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Social networks End -->
 
         <br> <br>
         <div class="container-fluid py-4 px-sm-3 px-md-5" style="background: #111111;">
