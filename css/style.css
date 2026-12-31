@@ -9804,6 +9804,225 @@ h6,
   font-size: 0.9rem;
 }
 
+.contact-section {
+  background-color: #f7f8fa;
+}
+
+.contact-section__form {
+  padding: 2rem;
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  border-top: 0;
+  box-shadow: 0 8px 24px rgba(23, 35, 54, 0.06);
+}
+
+.contact-section__label {
+  color: #31404b;
+  font-weight: 600;
+}
+
+.contact-section__form .form-control {
+  min-height: 46px;
+  border-color: #ced4da;
+  border-radius: 0;
+  font-family: "Montserrat", sans-serif;
+}
+
+.contact-section__form textarea.form-control {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.contact-section__form .form-control:focus {
+  border-color: #eb5e28;
+  box-shadow: 0 0 0 0.2rem rgba(235, 94, 40, 0.2);
+}
+
+.contact-section__form .btn-primary {
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+@media (max-width: 575.98px) {
+  .contact-section__form {
+    padding: 1.25rem;
+  }
+}
+
+.questionnaire-dialog {
+  width: min(720px, calc(100% - 2rem));
+  max-width: none;
+  max-height: 90vh;
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  color: #31404b;
+  background-color: #f7f8fa;
+  border: 0;
+  border-radius: 0.75rem;
+  box-shadow: 0 1.25rem 3rem rgba(0, 0, 0, 0.25);
+}
+
+.questionnaire-dialog::backdrop {
+  background: rgba(17, 17, 17, 0.72);
+}
+
+.questionnaire-dialog__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem 1.75rem;
+  color: #ffffff;
+  background-color: #1e2024;
+  border-bottom: 4px solid #eb5e28;
+}
+
+.questionnaire-dialog__title {
+  margin-bottom: 0.4rem;
+  color: #ffffff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.questionnaire-dialog__close {
+  padding: 0 0.35rem;
+  color: #ffffff;
+  background: transparent;
+  border: 0;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.questionnaire-dialog__close:focus-visible,
+.questionnaire-dialog button:focus-visible,
+.questionnaire-dialog input:focus-visible {
+  outline: 3px solid #eb5e28;
+  outline-offset: 2px;
+}
+
+.questionnaire-progress {
+  padding: 1.25rem 1.75rem 0;
+}
+
+.questionnaire-progress progress {
+  display: block;
+  width: 100%;
+  height: 0.65rem;
+  margin-bottom: 0.5rem;
+  accent-color: #eb5e28;
+}
+
+.questionnaire-progress p {
+  color: #31404b;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.questionnaire-form {
+  padding: 1rem 1.75rem 1.5rem;
+}
+
+.questionnaire-step {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+
+.questionnaire-step > legend {
+  width: 100%;
+  margin-bottom: 1.25rem;
+  color: #111111;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.questionnaire-question {
+  min-width: 0;
+  margin: 0 0 1rem;
+  padding: 0 0 1rem;
+  border: 0;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.questionnaire-question > legend,
+.questionnaire-question > label:first-child {
+  display: block;
+  width: 100%;
+  margin-bottom: 0.65rem;
+  color: #31404b;
+  font-weight: 600;
+}
+
+.questionnaire-options label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0.25rem 1rem 0.25rem 0;
+  font-weight: 400;
+}
+
+.questionnaire-options input[type="radio"],
+.questionnaire-options input[type="checkbox"] {
+  accent-color: #eb5e28;
+}
+
+.questionnaire-detail {
+  display: block !important;
+  margin-top: 0.5rem !important;
+}
+
+.questionnaire-detail[hidden] {
+  display: none !important;
+}
+
+.questionnaire-error {
+  display: block;
+  margin-top: 0.5rem;
+  color: #b02a37;
+}
+
+.questionnaire-disclaimer {
+  padding: 0.75rem 1rem;
+  color: #31404b;
+  background: #ffffff;
+  border-left: 4px solid #eb5e28;
+  font-size: 0.9rem;
+}
+
+.questionnaire-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.questionnaire-status {
+  margin-top: 0.75rem;
+  color: #31404b;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 575.98px) {
+  .questionnaire-dialog__header {
+    padding: 1.25rem;
+  }
+
+  .questionnaire-progress {
+    padding: 1rem 1.25rem 0;
+  }
+
+  .questionnaire-form {
+    padding: 1rem 1.25rem 1.25rem;
+  }
+
+  .questionnaire-options label {
+    margin-right: 0.65rem;
+  }
+}
+
 .routes-menu {
   position: relative;
 }
